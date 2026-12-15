@@ -103,5 +103,5 @@ photoshopcc.apps.tk-multi-shotgunpanel:
 photoshopcc.apps.tk-multi-reviewsubmission:
   display_name: Send for review
   render_media_hook: '{self}/render_media.py:{self}/{engine_name}/render_media.py'
-  submitter_hook: '{self}/submitter_create.py'
+  store_on_disk: false
   location: "@common.apps.tk-multi-reviewsubmission.location"

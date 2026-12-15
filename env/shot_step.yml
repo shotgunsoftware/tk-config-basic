@@ -13,7 +13,6 @@ description: Toolkit configuration to be loaded whenever an association with a
              shot_step has been established.
 
 includes:
-- includes/desktop2/all.yml
 - includes/houdini/shot_step.yml
 - includes/maya/shot_step.yml
 - includes/nuke/shot_step.yml
@@ -25,7 +24,6 @@ includes:
 - includes/shotgun/all.yml
 
 engines:
-  tk-desktop2: '@desktop2.all'
   tk-houdini: '@houdini.shot_step'
   tk-maya: '@maya.shot_step'
   tk-nuke: '@nuke.shot_step'
