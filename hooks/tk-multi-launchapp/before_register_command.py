@@ -39,8 +39,9 @@ class BeforeRegisterCommand(HookBaseClass):
         """
         # We're going to end up getting a SoftwareVersion for Nuke Studio that
         # wants to route us to the tk-nuke engine instance. We don't want that, so
-        # we'll redirect to tk-nukestudio.
-        if software_version.product == "NukeStudio":
+        # we'll redirect to tk-nukestudio. This config has no tk-hiero engine
+        # instance, so Hiero is redirected to tk-nukestudio as well.
+        if software_version.product in ("NukeStudio", "Hiero"):
             engine_instance_name = "tk-nukestudio"
 
         return engine_instance_name
