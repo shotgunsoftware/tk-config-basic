@@ -18,7 +18,6 @@ includes:
 - includes/nuke/project.yml
 - includes/flame/project.yml
 - includes/desktop/project.yml
-- includes/desktop2/all.yml
 - includes/shell/project.yml
 - includes/photoshopcc/project.yml
 - includes/aftereffects/project.yml
@@ -33,7 +32,6 @@ engines:
   tk-nuke: '@nuke.project'
   tk-nukestudio: '@nukestudio.project'
   tk-desktop: '@desktop.project'
-  tk-desktop2: '@desktop2.all'
   tk-shell: '@shell.project'
   tk-photoshopcc: '@photoshopcc.project'
   tk-aftereffects: '@aftereffects.project'
